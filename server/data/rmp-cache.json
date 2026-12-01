@@ -556,7 +556,774 @@
           "numRatings": 39,
           "wouldTakeAgain": 15,
           "url": "https://www.ratemyprofessors.com/professor/3033977"
-        }
+        },
+        "bhatt, manan priyanshu": null,
+        "ardekani, siamak": null,
+        "egan, caroline": null,
+        "gerolemou, maria g": {
+          "name": "Maria Portuondo",
+          "department": "Select department",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2042572"
+        },
+        "bauernschub, rich": {
+          "name": "Richard Teague",
+          "department": "Philosophy",
+          "avgRating": 5,
+          "avgDifficulty": 4,
+          "numRatings": 2,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2831807"
+        },
+        "earley, caitlin": {
+          "name": "Caitlin Torgerson",
+          "department": "Biomedical Engineering",
+          "avgRating": 1,
+          "avgDifficulty": 5,
+          "numRatings": 1,
+          "wouldTakeAgain": 50,
+          "url": "https://www.ratemyprofessors.com/professor/3116843"
+        },
+        "cui, wenqi": null,
+        "hickman, jared w": null,
+        "hong, su ji": null,
+        "brown, nate": {
+          "name": "Nate Brown",
+          "department": "Writing",
+          "avgRating": 5,
+          "avgDifficulty": 1.5,
+          "numRatings": 6,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2639736"
+        },
+        "brown, rebecca mary": {
+          "name": "Rebecca Brown",
+          "department": "Art History",
+          "avgRating": 5,
+          "avgDifficulty": 2,
+          "numRatings": 1,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1660012"
+        },
+        "greenstein, joseph l": {
+          "name": "Joe Cutrone",
+          "department": "Mathematics",
+          "avgRating": 3.6,
+          "avgDifficulty": 4,
+          "numRatings": 23,
+          "wouldTakeAgain": 65,
+          "url": "https://www.ratemyprofessors.com/professor/1327150"
+        },
+        "allsopp, benjamin william": {
+          "name": "Benjamin Carson",
+          "department": "Neurological Sciences",
+          "avgRating": 3.5,
+          "avgDifficulty": 5,
+          "numRatings": 3,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/1152207"
+        },
+        "anderson, emily s.k.": {
+          "name": "Emily Anderson",
+          "department": "Classics",
+          "avgRating": 4.6,
+          "avgDifficulty": 3,
+          "numRatings": 4,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/1746849"
+        },
+        "mufti, aamir": null,
+        "rustem, unver": null,
+        "mattingly, nimue mccabe": null,
+        "crisostomo, johaina katinka": null,
+        "miller, michael i": {
+          "name": "Michael Dinitz",
+          "department": "Computer Science",
+          "avgRating": 4,
+          "avgDifficulty": 4.3,
+          "numRatings": 3,
+          "wouldTakeAgain": 66.6667,
+          "url": "https://www.ratemyprofessors.com/professor/2130467"
+        },
+        "maclochlainn, scott": null,
+        "liao, zijun": {
+          "name": "Wenjing Liao",
+          "department": "Mathematics",
+          "avgRating": 5,
+          "avgDifficulty": 2,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2220996"
+        },
+        "mao, douglas": {
+          "name": "Douglas Mao",
+          "department": "English",
+          "avgRating": 4.9,
+          "avgDifficulty": 3.8,
+          "numRatings": 4,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/1289948"
+        },
+        "procupez, valeria": {
+          "name": "Valeria Procupez",
+          "department": "Anthropology",
+          "avgRating": 3,
+          "avgDifficulty": 4,
+          "numRatings": 1,
+          "wouldTakeAgain": 0,
+          "url": "https://www.ratemyprofessors.com/professor/2652083"
+        },
+        "loftis, cameron jalayer": {
+          "name": "Sharon Cameron",
+          "department": "English",
+          "avgRating": 3.9,
+          "avgDifficulty": 4.5,
+          "numRatings": 14,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/429853"
+        },
+        "roller, matthew": {
+          "name": "Matthew Roller",
+          "department": "Classics",
+          "avgRating": 3.9,
+          "avgDifficulty": 3.5,
+          "numRatings": 4,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/799846"
+        },
+        "flyntz, elizabeth": {
+          "name": "Elizabeth Humphries",
+          "department": "Biology",
+          "avgRating": 4,
+          "avgDifficulty": 2,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2924383"
+        },
+        "o'connor, marie theresa t": null,
+        "roos, suzanne lois": {
+          "name": "Suzanne Roos",
+          "department": "Languages",
+          "avgRating": 2.9,
+          "avgDifficulty": 1.2,
+          "numRatings": 9,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/440041"
+        },
+        "achinstein, sharon": {
+          "name": "Sharon Cameron",
+          "department": "English",
+          "avgRating": 3.9,
+          "avgDifficulty": 4.5,
+          "numRatings": 14,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/429853"
+        },
+        "mac gabhann, feilim": null,
+        "delibero, linda louise": {
+          "name": "Linda Gorman",
+          "department": "Psychology",
+          "avgRating": 4,
+          "avgDifficulty": 3.3,
+          "numRatings": 25,
+          "wouldTakeAgain": 80,
+          "url": "https://www.ratemyprofessors.com/professor/353280"
+        },
+        "lorts, justin": null,
+        "phillip, jude": null,
+        "favret, mary agnes": {
+          "name": "Mary Coghlan",
+          "department": "Leadership",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 3,
+          "wouldTakeAgain": 75,
+          "url": "https://www.ratemyprofessors.com/professor/2634271"
+        },
+        "kim, sujung": {
+          "name": "Kim Davis",
+          "department": "Biology",
+          "avgRating": 2.5,
+          "avgDifficulty": 3.9,
+          "numRatings": 14,
+          "wouldTakeAgain": 35.7143,
+          "url": "https://www.ratemyprofessors.com/professor/3078309"
+        },
+        "yoo, jungmin": {
+          "name": "Ken Yook",
+          "department": "Business",
+          "avgRating": 1.8,
+          "avgDifficulty": 4.2,
+          "numRatings": 14,
+          "wouldTakeAgain": 18.1818,
+          "url": "https://www.ratemyprofessors.com/professor/1691025"
+        },
+        "jackson, lawrence p": {
+          "name": "Lawrence Raifman",
+          "department": "Psychology",
+          "avgRating": 4,
+          "avgDifficulty": 3,
+          "numRatings": 12,
+          "wouldTakeAgain": 75,
+          "url": "https://www.ratemyprofessors.com/professor/1008792"
+        },
+        "micheli, mario": {
+          "name": "Mario Micheli",
+          "department": "Mathematics",
+          "avgRating": 4.7,
+          "avgDifficulty": 3.5,
+          "numRatings": 17,
+          "wouldTakeAgain": 94.1176,
+          "url": "https://www.ratemyprofessors.com/professor/2451757"
+        },
+        "daniel, andrew": {
+          "name": "Andrew Daniel",
+          "department": "English",
+          "avgRating": 4.1,
+          "avgDifficulty": 3,
+          "numRatings": 7,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/1099031"
+        },
+        "more, sara k": {
+          "name": "Sara More",
+          "department": "Computer Science",
+          "avgRating": 4.5,
+          "avgDifficulty": 3.6,
+          "numRatings": 8,
+          "wouldTakeAgain": 87.5,
+          "url": "https://www.ratemyprofessors.com/professor/2475145"
+        },
+        "ward, meredith c": {
+          "name": "Meredith Williams",
+          "department": "Philosophy",
+          "avgRating": 2.7,
+          "avgDifficulty": 2.7,
+          "numRatings": 3,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1044341"
+        },
+        "jin, ruhui": {
+          "name": "Jin Kim",
+          "department": "Mechanical Engineering",
+          "avgRating": 3.3,
+          "avgDifficulty": 4.5,
+          "numRatings": 4,
+          "wouldTakeAgain": 75,
+          "url": "https://www.ratemyprofessors.com/professor/2475028"
+        },
+        "miller, andrew h": null,
+        "kenton, sarah olivia": {
+          "name": "Sarah Smith",
+          "department": "Writing",
+          "avgRating": 1,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": 0,
+          "url": "https://www.ratemyprofessors.com/professor/2183705"
+        },
+        "liu, mia yinxing": null,
+        "rodgers, adam f": {
+          "name": "Adam Litwin",
+          "department": "Business",
+          "avgRating": 3,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1482724"
+        },
+        "stine, kyle j.": {
+          "name": "Kyle Cunningham",
+          "department": "Biology",
+          "avgRating": 4.2,
+          "avgDifficulty": 3.3,
+          "numRatings": 3,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1771355"
+        },
+        "kraemer, david robert burke": {
+          "name": "David Kraemer",
+          "department": "Mechanical Engineering",
+          "avgRating": 3.7,
+          "avgDifficulty": 2.4,
+          "numRatings": 8,
+          "wouldTakeAgain": 83.3333,
+          "url": "https://www.ratemyprofessors.com/professor/1993468"
+        },
+        "oses, corey": null,
+        "theodoropoulos, carolina eleni": null,
+        "wellington, shalima z": null,
+        "zchomelidse, nino": null,
+        "thakor, nitish vyomesh": {
+          "name": "Nitish Thakor",
+          "department": "Engineering",
+          "avgRating": 3.8,
+          "avgDifficulty": 3.8,
+          "numRatings": 4,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/542196"
+        },
+        "rosenthal, jesse karl": null,
+        "stager, jennifer": null,
+        "sova, matthew a": {
+          "name": "Matthew Parrett",
+          "department": "Economics",
+          "avgRating": 3,
+          "avgDifficulty": 2,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2705675"
+        },
+        "torcaso, fred": {
+          "name": "Fred Torcaso",
+          "department": "Mathematics",
+          "avgRating": 3.6,
+          "avgDifficulty": 3.1,
+          "numRatings": 28,
+          "wouldTakeAgain": 57.1429,
+          "url": "https://www.ratemyprofessors.com/professor/655405"
+        },
+        "taylor, casey overby": {
+          "name": "Taylor Jones",
+          "department": "Mathematics",
+          "avgRating": 5,
+          "avgDifficulty": 2,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/3062175"
+        },
+        "yatromanolakis, dimitrios": null,
+        "smith, joshua m": {
+          "name": "Joshua Vogelstein",
+          "department": "Biomedical Engineering",
+          "avgRating": 1,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 0,
+          "url": "https://www.ratemyprofessors.com/professor/2617280"
+        },
+        "wilbanks, rebecca": null,
+        "mehra, julianne marlis": null,
+        "kuo, scot c": null,
+        "ceritoglu, can": null,
+        "choy, marina": null,
+        "dickason, cara nash": null,
+        "bader, joel s": {
+          "name": "Joel Tolman",
+          "department": "Chemistry",
+          "avgRating": 2.6,
+          "avgDifficulty": 4,
+          "numRatings": 11,
+          "wouldTakeAgain": 45.4545,
+          "url": "https://www.ratemyprofessors.com/professor/2416759"
+        },
+        "rao, shweta namdev": {
+          "name": "Shweta Gaonkar",
+          "department": "Economics",
+          "avgRating": 1,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 0,
+          "url": "https://www.ratemyprofessors.com/professor/2409344"
+        },
+        "walker, elizabeth c": {
+          "name": "Elizabeth Humphries",
+          "department": "Biology",
+          "avgRating": 4,
+          "avgDifficulty": 2,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2924383"
+        },
+        "forte, joe francis": {
+          "name": "Joe Cutrone",
+          "department": "Mathematics",
+          "avgRating": 3.6,
+          "avgDifficulty": 4,
+          "numRatings": 23,
+          "wouldTakeAgain": 65,
+          "url": "https://www.ratemyprofessors.com/professor/1327150"
+        },
+        "smith, sarah harrison": {
+          "name": "Sarah Smith",
+          "department": "Writing",
+          "avgRating": 1,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": 0,
+          "url": "https://www.ratemyprofessors.com/professor/2183705"
+        },
+        "pearlman, rebecca shari": {
+          "name": "Rebecca Pearlman",
+          "department": "Biology",
+          "avgRating": 4.2,
+          "avgDifficulty": 2.2,
+          "numRatings": 33,
+          "wouldTakeAgain": 94.1176,
+          "url": "https://www.ratemyprofessors.com/professor/654282"
+        },
+        "charles, adam": {
+          "name": "Adam Litwin",
+          "department": "Business",
+          "avgRating": 3,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1482724"
+        },
+        "conner, berkley dawn": null,
+        "hilliard, amanda dawn": null,
+        "reiser, julie": {
+          "name": "Julie Reiser",
+          "department": "Communication",
+          "avgRating": 4.5,
+          "avgDifficulty": 2,
+          "numRatings": 6,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1029961"
+        },
+        "ross, andy": null,
+        "consani, caterina (katia)": null,
+        "bronstein, michaela": null,
+        "clayton, amanda m": null,
+        "cannon, christopher": {
+          "name": "Christopher Higgins",
+          "department": "Political Science",
+          "avgRating": 3.5,
+          "avgDifficulty": 5,
+          "numRatings": 4,
+          "wouldTakeAgain": 25,
+          "url": "https://www.ratemyprofessors.com/professor/2517633"
+        },
+        "broholm, collin leslie": {
+          "name": "Collin Broholm",
+          "department": "Physics",
+          "avgRating": 3.5,
+          "avgDifficulty": 3.9,
+          "numRatings": 16,
+          "wouldTakeAgain": 62.5,
+          "url": "https://www.ratemyprofessors.com/professor/737431"
+        },
+        "da, nan": {
+          "name": "Nan Zhao",
+          "department": "Chinese",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2699088"
+        },
+        "cutrone, joseph w": {
+          "name": "Joe Cutrone",
+          "department": "Mathematics",
+          "avgRating": 3.6,
+          "avgDifficulty": 4,
+          "numRatings": 23,
+          "wouldTakeAgain": 65,
+          "url": "https://www.ratemyprofessors.com/professor/1327150"
+        },
+        "im, mee seong": null,
+        "nealon, chris": {
+          "name": "Christopher Nealon",
+          "department": "English",
+          "avgRating": 4,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1651661"
+        },
+        "young, jamie": {
+          "name": "Jamie Young",
+          "department": "Chemistry",
+          "avgRating": 4.4,
+          "avgDifficulty": 3.2,
+          "numRatings": 53,
+          "wouldTakeAgain": 84.9057,
+          "url": "https://www.ratemyprofessors.com/professor/2447109"
+        },
+        "dean, gabrielle": {
+          "name": "Gabrielle M Spiegel",
+          "department": "History",
+          "avgRating": 5,
+          "avgDifficulty": 2.5,
+          "numRatings": 2,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1490122"
+        },
+        "abdeddine, ali": null,
+        "jafire, sana": {
+          "name": "Sana Jafire",
+          "department": "Languages",
+          "avgRating": 4,
+          "avgDifficulty": 2.5,
+          "numRatings": 2,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2230704"
+        },
+        "de azeredo cerqueira, flavia christina": null,
+        "anderson, bruce": null,
+        "ratnanather, tilak t": null,
+        "juharyan, victoria": {
+          "name": "Victoria  Juharyan",
+          "department": "Russian",
+          "avgRating": 5,
+          "avgDifficulty": 1,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/3148706"
+        },
+        "bae, wonjung": null,
+        "dunleavey, jess": null,
+        "durr, nicholas": {
+          "name": "Nicholas Durr",
+          "department": "Biomedical",
+          "avgRating": 4,
+          "avgDifficulty": 5,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2051829"
+        },
+        "reese, mike j": {
+          "name": "Michael Dinitz",
+          "department": "Computer Science",
+          "avgRating": 4,
+          "avgDifficulty": 4.3,
+          "numRatings": 3,
+          "wouldTakeAgain": 66.6667,
+          "url": "https://www.ratemyprofessors.com/professor/2130467"
+        },
+        "kanold, patrick": {
+          "name": "Patrick Fessenbecker",
+          "department": "Philosophy",
+          "avgRating": 4.2,
+          "avgDifficulty": 2.9,
+          "numRatings": 8,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1296091"
+        },
+        "ratigan, christopher j": {
+          "name": "Christopher Higgins",
+          "department": "Political Science",
+          "avgRating": 3.5,
+          "avgDifficulty": 5,
+          "numRatings": 4,
+          "wouldTakeAgain": 25,
+          "url": "https://www.ratemyprofessors.com/professor/2517633"
+        },
+        "kim, soo yun lee": {
+          "name": "Soo Yun Lee",
+          "department": "Languages",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2195539"
+        },
+        "kerris, louise aicha": {
+          "name": "Louise Schiavone",
+          "department": "Business",
+          "avgRating": 2.3,
+          "avgDifficulty": 3.1,
+          "numRatings": 16,
+          "wouldTakeAgain": 11.1111,
+          "url": "https://www.ratemyprofessors.com/professor/1580786"
+        },
+        "hearty, ryan": null,
+        "timp, winston": null,
+        "yi, ji": null,
+        "tasho, emi": {
+          "name": "Emi Tasho",
+          "department": "Japanese",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/3157741"
+        },
+        "zannirato, alessandro": {
+          "name": "Alessandro Zannirato",
+          "department": "Italian",
+          "avgRating": 4.2,
+          "avgDifficulty": 3.7,
+          "numRatings": 13,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/836397"
+        },
+        "tracy, michelle eileen": {
+          "name": "Michelle Barton",
+          "department": "Business",
+          "avgRating": 2.3,
+          "avgDifficulty": 3,
+          "numRatings": 3,
+          "wouldTakeAgain": 33.3333,
+          "url": "https://www.ratemyprofessors.com/professor/2852772"
+        },
+        "roche, camille": {
+          "name": "Rochelle Tobias",
+          "department": "German",
+          "avgRating": 2.2,
+          "avgDifficulty": 3.2,
+          "numRatings": 5,
+          "wouldTakeAgain": 50,
+          "url": "https://www.ratemyprofessors.com/professor/1125162"
+        },
+        "zhao, nan": {
+          "name": "Nan Zhao",
+          "department": "Chinese",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2699088"
+        },
+        "yang, shuyi": {
+          "name": "Shuyi Yang",
+          "department": "Chinese",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2632433"
+        },
+        "bessire, mirit": null,
+        "gligoric, kristina": null,
+        "piccardi, tiziano": null,
+        "garg, gagan": {
+          "name": "Gagan Garg",
+          "department": "Computer Science",
+          "avgRating": 4.4,
+          "avgDifficulty": 3.3,
+          "numRatings": 7,
+          "wouldTakeAgain": 85.7143,
+          "url": "https://www.ratemyprofessors.com/professor/2836701"
+        },
+        "leschke, tim r": {
+          "name": "Tim Leschke",
+          "department": "Computer Science",
+          "avgRating": 2.4,
+          "avgDifficulty": 1.6,
+          "numRatings": 5,
+          "wouldTakeAgain": 40,
+          "url": "https://www.ratemyprofessors.com/professor/2882792"
+        },
+        "reiter, joshua jay": {
+          "name": "Joshua Vogelstein",
+          "department": "Biomedical Engineering",
+          "avgRating": 1,
+          "avgDifficulty": 3,
+          "numRatings": 1,
+          "wouldTakeAgain": 0,
+          "url": "https://www.ratemyprofessors.com/professor/2617280"
+        },
+        "marra, steven p": {
+          "name": "Steven Marra",
+          "department": "Mechanical Engineering",
+          "avgRating": 4.5,
+          "avgDifficulty": 2.6,
+          "numRatings": 12,
+          "wouldTakeAgain": 87.5,
+          "url": "https://www.ratemyprofessors.com/professor/1889349"
+        },
+        "sangree, rachel herring": {
+          "name": "Rachel Sangree",
+          "department": "Civil Engineering",
+          "avgRating": 4,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/1964546"
+        },
+        "fiedorowicz, barbara anna": null,
+        "jones, taylor": {
+          "name": "Taylor Jones",
+          "department": "Mathematics",
+          "avgRating": 5,
+          "avgDifficulty": 2,
+          "numRatings": 1,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/3062175"
+        },
+        "ryan, dan": null,
+        "wentworth-nice, prairie": {
+          "name": "Prairie Wentworth-Nice",
+          "department": "Mathematics",
+          "avgRating": 3.3,
+          "avgDifficulty": 3.1,
+          "numRatings": 11,
+          "wouldTakeAgain": 54.5455,
+          "url": "https://www.ratemyprofessors.com/professor/3042267"
+        },
+        "o'hara, ryan patrick": null,
+        "mesard, betsy": null,
+        "kenney, kendrick": null,
+        "westcot, andrea": null,
+        "dawkins, diedre nyota": null,
+        "ozoria, luis": null,
+        "manceor, christina m": null,
+        "schoepf, el": null,
+        "krogol, colette": null,
+        "mcginness, robin edward": null,
+        "ihnen, megan": null,
+        "hirina, kelly": {
+          "name": "Kelly Woodard",
+          "department": "Education",
+          "avgRating": 5,
+          "avgDifficulty": 3.5,
+          "numRatings": 2,
+          "wouldTakeAgain": 100,
+          "url": "https://www.ratemyprofessors.com/professor/2413329"
+        },
+        "roney, patrick kevin": {
+          "name": "Patrick Cummings",
+          "department": "Biology",
+          "avgRating": 3,
+          "avgDifficulty": 4,
+          "numRatings": 3,
+          "wouldTakeAgain": 33.3333,
+          "url": "https://www.ratemyprofessors.com/professor/2056298"
+        },
+        "foster, daniel harmon": null,
+        "thorndike, oliver": null,
+        "thomas, sarah j": {
+          "name": "Sarah Smith",
+          "department": "Writing",
+          "avgRating": 1,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": 0,
+          "url": "https://www.ratemyprofessors.com/professor/2183705"
+        },
+        "pennix, christopher": {
+          "name": "Christopher Higgins",
+          "department": "Political Science",
+          "avgRating": 3.5,
+          "avgDifficulty": 5,
+          "numRatings": 4,
+          "wouldTakeAgain": 25,
+          "url": "https://www.ratemyprofessors.com/professor/2517633"
+        },
+        "halm, laura": {
+          "name": "Laura Papish",
+          "department": "Philosophy",
+          "avgRating": 5,
+          "avgDifficulty": 3,
+          "numRatings": 2,
+          "wouldTakeAgain": -1,
+          "url": "https://www.ratemyprofessors.com/professor/1570809"
+        },
+        "seshie-nasser, hellen adzo": {
+          "name": "Hellen Seshie-Nasser",
+          "department": "Economics",
+          "avgRating": 4.4,
+          "avgDifficulty": 3,
+          "numRatings": 7,
+          "wouldTakeAgain": 85.7143,
+          "url": "https://www.ratemyprofessors.com/professor/2738691"
+        },
+        "marshall-stevens, kobe": null
       }
     },
     "temple": {

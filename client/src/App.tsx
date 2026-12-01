@@ -20,6 +20,7 @@ import { GeneratorBar } from './components/GeneratorBar';
 import { Planner } from './components/Planner';
 import { CourseDetail } from './components/CourseDetail';
 import { IcsExport } from './components/IcsExport';
+import { QuickStart } from './components/QuickStart';
 import { catalogTerm, loadPlan } from './plan';
 
 const DEFAULT_CONSTRAINTS: Constraints = {
@@ -217,10 +218,11 @@ export default function App() {
     );
   };
 
-  const runGenerate = async (best = false) => {
+  // `sel` lets QuickStart generate for a selection it just set (state isn't updated yet)
+  const runGenerate = async (best = false, sel: Selected[] = selected) => {
     if (genBusy) return;
     setGenBusy(true);
-    const chosen = selected
+    const chosen = sel
       .map((s) => courseMap.get(s.code))
       .filter((c): c is Course => !!c);
     // make sure every instructor's rating is cached before scoring schedules
@@ -232,7 +234,7 @@ export default function App() {
     }
     setGenBusy(false);
     const lockedIdx = chosen.map((c) => {
-      const entry = selected.find((s) => s.code === c.code);
+      const entry = sel.find((s) => s.code === c.code);
       return entry?.locked && entry.sectionIdx != null ? entry.sectionIdx : null;
     });
     const result = generateSchedules(chosen, constraints, {
@@ -561,15 +563,30 @@ export default function App() {
                 </span>
               )}
             </div>
-            <Calendar
-              courseMap={courseMap}
-              selected={selected}
-              colorOf={colorOf}
-              activeDrag={activeDrag}
-              hoverTarget={hoverTarget}
-              onToggleLock={toggleLock}
-              onInfo={setDetailCode}
-            />
+            <div className="cal-stage">
+              <Calendar
+                courseMap={courseMap}
+                selected={selected}
+                colorOf={colorOf}
+                activeDrag={activeDrag}
+                hoverTarget={hoverTarget}
+                onToggleLock={toggleLock}
+                onInfo={setDetailCode}
+              />
+              {!selected.length && courses.length > 0 && !activeDrag && (
+                <QuickStart
+                  key={`${school}:${term}`}
+                  school={school}
+                  term={term}
+                  courseMap={courseMap}
+                  onBuild={(codes) => {
+                    const sel = codes.map((code) => ({ code, sectionIdx: null }));
+                    setSelected(sel);
+                    runGenerate(true, sel);
+                  }}
+                />
+              )}
+            </div>
           </div>
         </div>
         )}
